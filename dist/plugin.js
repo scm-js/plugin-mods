@@ -18109,7 +18109,7 @@ var MOD_KO = {
 };
 
 // monaco.ts
-var DIST_TAG = "monaco-0.56.0-2";
+var DIST_TAG = "monaco-0.56.0-3";
 var DEFAULT_DIST = `https://cdn.jsdelivr.net/gh/scm-js/plugin-trigscript@${DIST_TAG}/dist`;
 var DIST_STORAGE_KEY = "monacoDist";
 var THEME = "scm";
